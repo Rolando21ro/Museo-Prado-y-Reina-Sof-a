@@ -1,0 +1,644 @@
+{
+  "prado": {
+    "name": "Museo del Prado",
+    "route": [
+      {
+        "id": "0",
+        "title": "El jardín de las delicias",
+        "artist": "El Bosco",
+        "floor": "0",
+        "room": "56A",
+        "challenge": "Encuentra un animal imposible",
+        "question": "¿Qué nombre le pondrías?",
+        "narration": "El Bosco imaginó un mundo lleno de criaturas sorprendentes. En este tríptico hay jardines, personas y seres que parecen salidos de un sueño. Mira cada rincón: una fruta gigante, un animal fantástico y una historia diferente te esperan. No necesitas entender todos los símbolos para disfrutarlo. Tu imaginación también forma parte del juego. ¿Qué criatura parece más extraña? Este cuadro tiene tres partes, como si fueran tres ventanas abiertas a mundos distintos. No intentes verlo todo de golpe. Primero mira una zona pequeña y luego cambia a otra. ¿Ves una fruta que parece demasiado grande? ¿Y algún animal mezclado con otro? Si el pintor te dejara entrar en este jardín, ¿qué camino elegirías? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra un animal imposible",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué nombre le pondrías?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra un animal imposible.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué nombre le pondrías? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 68,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution.jpg",
+          "status": "source-reviewed-no-local-image",
+          "rightsNote": "La ficha Commons declara dominio público de la reproducción; revisar su alcance territorial y descargar el archivo original verificado antes de redistribuir."
+        }
+      },
+      {
+        "id": "1",
+        "title": "El triunfo de la Muerte",
+        "artist": "Pieter Bruegel el Viejo",
+        "floor": "0",
+        "room": "55A",
+        "challenge": "Busca un instrumento musical",
+        "question": "¿Cómo ayudarías a los personajes?",
+        "narration": "Bruegel pintó una escena muy movida que recuerda que la vida es valiosa. Hay muchísimos personajes y pequeñas historias. Aunque puede parecer inquietante, podemos mirar sus detalles como detectives: algunos intentan escapar y otros siguen con sus actividades. Busca un instrumento musical. ¿Qué sonido crees que se escucharía aquí? Aquí aparecen muchísimas pequeñas escenas, casi como las viñetas de un cómic. Es una obra sobre la fragilidad de la vida, y puede dar un poco de miedo. Si te incomoda, puedes pasar a la siguiente misión sin perder la aventura. Fíjate en las cosas que los personajes llevan consigo. ¿Hay alguien que todavía intenta disfrutar de la música? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca un instrumento musical",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Cómo ayudarías a los personajes?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca un instrumento musical.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Cómo ayudarías a los personajes? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 66,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      },
+      {
+        "id": "2",
+        "title": "Autorretrato",
+        "artist": "Alberto Durero",
+        "floor": "0",
+        "room": "55B",
+        "challenge": "Observa el cabello del pintor",
+        "question": "¿Qué detalle elegirías para tu autorretrato?",
+        "narration": "Durero se pintó a sí mismo hace más de quinientos años. Mira su ropa, su peinado y la forma en que nos mira. Un autorretrato es una manera de contar quién eres sin decir una palabra. ¿Qué objeto o gesto te representaría a ti? El artista quiso mostrar muchos detalles de su apariencia. Los mechones de pelo, la textura de la ropa y la expresión del rostro están pintados con paciencia. Parece que el personaje nos está mirando desde hace siglos. ¿Qué crees que quería contar de sí mismo? Mira las manos y la cara. ¿Qué elemento añadirías a tu propio retrato? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Observa el cabello del pintor",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué detalle elegirías para tu autorretrato?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Observa el cabello del pintor.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué detalle elegirías para tu autorretrato? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 63,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      },
+      {
+        "id": "3",
+        "title": "La Anunciación",
+        "artist": "Fra Angelico",
+        "floor": "0",
+        "room": "56B",
+        "challenge": "Busca las alas del ángel",
+        "question": "¿Qué colores usarías para una buena noticia?",
+        "narration": "Fra Angelico pintó una escena de anuncio y sorpresa. Fíjate en las columnas, el jardín y los colores de las alas. Las pinturas antiguas cuentan historias con gestos y símbolos. Si tuvieras que pintar una noticia emocionante, ¿cómo harías para que todos entendieran la emoción? En esta pintura las líneas del edificio nos ayudan a entrar en la escena. El jardín y la arquitectura también cuentan parte de la historia. Los pintores usaban colores y gestos para que quienes miraban entendieran lo que estaba sucediendo. Observa las alas y las manos. ¿Quién parece escuchar y quién parece hablar? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca las alas del ángel",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué colores usarías para una buena noticia?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca las alas del ángel.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué colores usarías para una buena noticia? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 62,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      },
+      {
+        "id": "4",
+        "title": "El 3 de mayo de 1808",
+        "artist": "Francisco de Goya",
+        "floor": "0",
+        "room": "64",
+        "challenge": "Encuentra la fuente de luz",
+        "question": "¿Qué significa ayudar a alguien?",
+        "narration": "Goya pintó un momento muy triste de la historia de Madrid. No es una escena de aventuras divertida: nos invita a pensar en las personas que sufren durante una guerra. Observa la luz y cómo ilumina a un personaje. Podemos hablar de valentía, empatía y paz. Si prefieres, puedes saltar esta misión. La luz es una de las grandes protagonistas. Ilumina a unas personas mientras otras quedan en sombra. No estamos viendo una victoria gloriosa, sino el sufrimiento que causa la violencia. Esta misión no exige mirar los detalles más duros. Puedes observar solo la luz y conversar con tu familia. ¿Por qué crees que Goya eligió iluminar a una persona con tanta fuerza? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra la fuente de luz",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué significa ayudar a alguien?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra la fuente de luz.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué significa ayudar a alguien? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 69,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      },
+      {
+        "id": "5",
+        "title": "El caballero de la mano en el pecho",
+        "artist": "El Greco",
+        "floor": "1",
+        "room": "9B",
+        "challenge": "Encuentra la mano sobre el pecho",
+        "question": "¿Qué promesa podría estar haciendo?",
+        "narration": "Este caballero posa con una mano sobre el pecho. El Greco pintó un rostro serio y una mirada que parece tener algo que contar. ¿Por qué habrá elegido esa postura? Las pinturas pueden guardar misterios sin necesidad de esconder monstruos. Inventa una promesa para este personaje. No sabemos con seguridad quién es el hombre retratado. Eso convierte el cuadro en un misterio auténtico. Su ropa oscura hace destacar la cara, la mano y la espada. El pintor alargaba a veces las figuras para crear un estilo muy personal. Si el caballero pudiera hablar durante diez segundos, ¿qué te contaría? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra la mano sobre el pecho",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué promesa podría estar haciendo?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra la mano sobre el pecho.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué promesa podría estar haciendo? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 62,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      },
+      {
+        "id": "6",
+        "title": "Las Meninas",
+        "artist": "Diego Velázquez",
+        "floor": "1",
+        "room": "12",
+        "challenge": "Busca el espejo del fondo",
+        "question": "¿Quién mira a quién?",
+        "narration": "¡Atención! Velázquez aparece dentro de su propio cuadro. En el centro está la infanta Margarita con personas de su entorno. Al fondo hay un espejo diminuto donde se reflejan dos figuras. ¿A quién está pintando el artista? Mira las miradas, la puerta abierta y hasta el perro. Este cuadro es un auténtico rompecabezas visual. El espejo del fondo es diminuto, pero cambia la historia de todo el cuadro. También hay una puerta abierta con una persona en ella. Algunos personajes nos miran directamente y otros parecen distraídos. Velázquez juega con la pregunta de quién observa a quién. ¿Puedes encontrar al perro sin acercarte demasiado? ¿Y la persona que aparece en la puerta? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca el espejo del fondo",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Quién mira a quién?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca el espejo del fondo.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Quién mira a quién? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 68,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Las_Meninas_detail.jpg",
+          "status": "source-reviewed-no-local-image",
+          "rightsNote": "La ficha Commons declara dominio público de la reproducción; revisar su alcance territorial y descargar el archivo original verificado antes de redistribuir."
+        }
+      },
+      {
+        "id": "7",
+        "title": "Las tres Gracias",
+        "artist": "Pedro Pablo Rubens",
+        "floor": "1",
+        "room": "29",
+        "challenge": "Busca flores en la escena",
+        "question": "¿Cómo dibujarías la amistad?",
+        "narration": "Rubens pintó a tres figuras mitológicas unidas en un gesto de cercanía. Mira cómo se enlazan y cómo el paisaje acompaña la escena. En el arte, los cuerpos pueden tener formas muy diferentes. Lo importante aquí es descubrir cómo se representa la unión. ¿Qué gesto usarías tú para pintar la amistad? La escena procede de la mitología clásica. Las figuras están juntas y forman casi un círculo. Fíjate en los gestos y en cómo la luz ilumina los cuerpos. Los artistas han representado la belleza de formas muy distintas a lo largo de la historia. ¿Qué detalles del paisaje ayudan a crear una sensación de calma? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca flores en la escena",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Cómo dibujarías la amistad?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca flores en la escena.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Cómo dibujarías la amistad? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 65,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      },
+      {
+        "id": "8",
+        "title": "La familia de Carlos IV",
+        "artist": "Francisco de Goya",
+        "floor": "1",
+        "room": "32",
+        "challenge": "Encuentra al pintor",
+        "question": "¿Cómo posarías con tu familia?",
+        "narration": "¡Hora de buscar caras! Goya reunió a la familia real en un gran retrato. Cada persona lleva ropa especial y tiene una expresión diferente. Si miras bien, también aparece el pintor. ¿Dónde se ha escondido? Imagina que tu familia posa para un retrato: ¿quién haría una mueca? En un retrato de grupo hay muchas decisiones: quién se coloca delante, quién queda detrás y cómo mira cada persona. Los vestidos y las joyas también nos hablan de la época. Goya no se olvidó de incluirse en el cuadro. Busca a dos personajes con expresiones diferentes. ¿Quién parece más serio? ¿Quién parece más tranquilo? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra al pintor",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Cómo posarías con tu familia?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra al pintor.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Cómo posarías con tu familia? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 63,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "No se ha verificado un archivo concreto ni su licencia de reutilización."
+        }
+      }
+    ],
+    "map": "https://servicios.museodelprado.es/doclinks/pdf/visita/plano/m/2025/plano_esp.pdf"
+  },
+  "reina": {
+    "name": "Museo Reina Sofía",
+    "route": [
+      {
+        "id": "0",
+        "title": "Mujer en azul",
+        "artist": "Pablo Picasso",
+        "floor": "2",
+        "room": "201.02",
+        "challenge": "Encuentra tres tonos de azul",
+        "question": "¿Qué emoción te transmite?",
+        "narration": "Picasso pintó este retrato cuando era muy joven. El vestido azul y la postura del personaje llaman la atención. No hace falta adivinar qué pensaba la modelo: observa cómo el color cambia el ambiente. ¿Cómo sería este retrato si el vestido fuera amarillo? Picasso pintó esta obra en Madrid en 1901. Los colores y la pose ayudan a crear un ambiente muy particular. El azul puede recordarnos al frío, al cielo o a la tranquilidad, pero cada persona puede sentir algo distinto. Observa el vestido y el fondo. ¿Dónde ves el azul más intenso? ¿Qué cambia cuando miras la cara? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra tres tonos de azul",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué emoción te transmite?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra tres tonos de azul.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué emoción te transmite? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 63,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "1",
+        "title": "La tertulia del Café de Pombo",
+        "artist": "José Gutiérrez Solana",
+        "floor": "2",
+        "room": "201.03",
+        "challenge": "Busca a la persona de pie",
+        "question": "¿De qué estarán hablando?",
+        "narration": "Antes de que existieran los chats, muchas personas se reunían en cafés para conversar sobre libros e ideas. Solana pintó una de esas reuniones en Madrid. Busca a quien está de pie. ¿De qué crees que están hablando? Inventa una conversación divertida entre dos personajes. En esta escena los personajes se reúnen alrededor de una mesa. Un café puede ser un lugar para intercambiar ideas, escuchar historias o debatir. El pintor eligió una iluminación y unas expresiones que parecen sacadas de una película antigua. ¿Puedes contar cuántas personas están alrededor de la mesa? ¿Quién parece estar escuchando con más atención? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca a la persona de pie",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿De qué estarán hablando?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca a la persona de pie.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿De qué estarán hablando? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 63,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "2",
+        "title": "Autorretrato",
+        "artist": "Ángeles Santos",
+        "floor": "2",
+        "room": "203.02",
+        "challenge": "Observa la mirada",
+        "question": "¿Cómo te retratarías?",
+        "narration": "Ángeles Santos empezó a crear arte siendo muy joven. Aquí se retrató a sí misma. Mira su expresión y los colores que eligió. Un autorretrato no tiene que parecer una fotografía: puede contar cómo te sientes. ¿Qué color elegirías para pintar tu personalidad? El artista quiso mostrar muchos detalles de su apariencia. Los mechones de pelo, la textura de la ropa y la expresión del rostro están pintados con paciencia. Parece que el personaje nos está mirando desde hace siglos. ¿Qué crees que quería contar de sí mismo? Mira las manos y la cara. ¿Qué elemento añadirías a tu propio retrato? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Observa la mirada",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Cómo te retratarías?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Observa la mirada.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Cómo te retratarías? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 63,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "3",
+        "title": "Un mundo",
+        "artist": "Ángeles Santos",
+        "floor": "2",
+        "room": "205.06",
+        "challenge": "Busca una escena imposible",
+        "question": "¿Cómo sería tu planeta?",
+        "narration": "Ángeles Santos imaginó un mundo que parece flotar entre el sueño y la realidad. Lo pintó siendo muy joven. En este universo las reglas no son exactamente las de nuestro planeta. Busca un detalle que no podría ocurrir en la vida cotidiana. ¿Cómo sería el mundo que inventarías tú? La artista pintó este universo cuando era muy joven, y logró convertir su imaginación en una pintura enorme y sorprendente. Hay figuras, construcciones y escenas que invitan a recorrer la superficie con la mirada. Es como un mapa de un planeta que no existe. Busca un lugar donde te gustaría vivir y otro que te parezca misterioso. ¿Qué reglas tendría ese planeta? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca una escena imposible",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Cómo sería tu planeta?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca una escena imposible.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Cómo sería tu planeta? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 67,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "https://commons.wikimedia.org/wiki/Category:A_world_by_%C3%81ngeles_Santos",
+          "status": "source-reviewed-no-local-image",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "4",
+        "title": "La dama oferente",
+        "artist": "Pablo Picasso",
+        "floor": "2",
+        "room": "205.09",
+        "challenge": "Busca formas redondas",
+        "question": "¿Qué crees que ofrece?",
+        "narration": "Esta escultura de Picasso está hecha con volúmenes grandes y sorprendentes. Puede recordarte a una persona, pero sus formas no son realistas. Da un paso atrás y observa la silueta sin tocarla. ¿Qué crees que sostiene? ¿Podrías inventar una escultura usando formas geométricas? Esta obra es una escultura, así que no tienes que mirarla como un cuadro plano. Sin tocarla, prueba a cambiar un poco tu posición para observar su silueta. Las formas simplificadas pueden transmitir una idea sin mostrar cada detalle de una persona real. ¿Qué formas geométricas encuentras? ¿Círculos, curvas o líneas rectas? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca formas redondas",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué crees que ofrece?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca formas redondas.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué crees que ofrece? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 60,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "5",
+        "title": "Guernica",
+        "artist": "Pablo Picasso",
+        "floor": "2",
+        "room": "205.10",
+        "challenge": "Encuentra el caballo y el toro",
+        "question": "¿Cómo representarías la paz?",
+        "narration": "Guernica es una pintura enorme en blanco, negro y gris. Picasso la hizo después del bombardeo de la localidad de Gernika durante la Guerra Civil. Muestra el dolor de la guerra, por eso puede provocar tristeza. Busca el caballo y el toro. Después piensa: ¿qué imagen dibujarías tú para pedir un mundo en paz? Esta pintura se creó en 1937 y habla del sufrimiento provocado por la guerra. Picasso decidió no usar colores vivos. Hay personas y animales en una escena de gran tensión. Si te produce tristeza, es normal: el arte también sirve para hablar de emociones difíciles. Sin buscar una respuesta única, observa las caras y los gestos. ¿Qué detalle te parece que expresa mejor el miedo? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra el caballo y el toro",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Cómo representarías la paz?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra el caballo y el toro.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Cómo representarías la paz? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 71,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "https://commons.wikimedia.org/wiki/File:Guernica_-_Pablo_Picasso_-_1937_-_Museo_Nacional_Centro_de_Arte_Reina_Sof%C3%ADa_a_Madrid,_2024.jpg",
+          "status": "source-reviewed-no-local-image",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "6",
+        "title": "Naturaleza muerta",
+        "artist": "Salvador Dalí",
+        "floor": "2",
+        "room": "205.17",
+        "challenge": "Encuentra un objeto cotidiano",
+        "question": "¿En qué lo transformarías?",
+        "narration": "Dalí observaba los objetos de una manera especial. Incluso una naturaleza muerta puede convertirse en un juego de formas y colores. Mira los objetos y descubre cuál te parece más interesante. Si uno de ellos cobrara vida, ¿qué aventura protagonizaría? Una naturaleza muerta representa objetos que normalmente no se mueven: cosas que podemos encontrar en una mesa o en una habitación. Los artistas pueden cambiar su forma, su tamaño o su relación con otros objetos para sorprendernos. Elige un objeto y descríbelo sin decir su nombre. ¿Podría otra persona adivinar cuál es? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra un objeto cotidiano",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿En qué lo transformarías?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra un objeto cotidiano.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿En qué lo transformarías? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 59,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "7",
+        "title": "Figura",
+        "artist": "Pablo Picasso",
+        "floor": "2",
+        "room": "206.02",
+        "challenge": "Busca una forma inesperada",
+        "question": "¿Qué ves primero?",
+        "narration": "Picasso no siempre quería pintar personas como aparecen en una fotografía. A veces cambiaba las formas para explorar nuevas ideas. Observa esta figura sin preocuparte por acertar. Dos personas pueden ver cosas distintas. ¿Qué partes reconoces y cuáles te sorprenden? A veces una figura artística no intenta copiar exactamente la realidad. Las formas pueden girarse, simplificarse o mezclarse. Eso nos obliga a mirar de otra manera. No hay que adivinar qué pensaba el artista para poder disfrutar de la obra. Mira la figura desde lejos y luego de cerca, sin invadir el espacio de otros visitantes. ¿Descubres algo diferente? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Busca una forma inesperada",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué ves primero?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Busca una forma inesperada.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué ves primero? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 62,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      },
+      {
+        "id": "8",
+        "title": "Composición vibracionista",
+        "artist": "Rafael Barradas",
+        "floor": "2",
+        "room": "207.02",
+        "challenge": "Encuentra líneas de movimiento",
+        "question": "¿Qué sonido tendría?",
+        "narration": "Barradas exploró cómo expresar movimiento con formas y colores. Imagina que esta pintura es una canción que puedes ver. Mira sus líneas y decide cuáles parecen rápidas y cuáles tranquilas. ¿Qué ritmo tendría? ¡Puedes inventarlo sin hacer ruido en la sala! El vibracionismo exploraba la sensación de energía y movimiento en una imagen. Las líneas, los colores y los fragmentos pueden parecer un ritmo visual. Imagina que el cuadro tiene un botón de reproducción, aunque aquí no vamos a hacer ruido. ¿Qué zona parece más rápida? ¿Qué zona parece más tranquila? Ahora respira, observa en silencio unos segundos y comparte tu descubrimiento con quien te acompaña. Recuerda que no hay que tocar la obra ni correr. Si no la encuentras en esta sala, pide ayuda o pasa a otra misión. ¡Los buenos detectives también saben cambiar de plan!",
+        "minutes": 8,
+        "source": "Plano o ficha oficial del museo; confirmar el día de visita",
+        "challenges": {
+          "explorador": {
+            "task": "Encuentra líneas de movimiento",
+            "hint": "Busca primero las formas grandes y los colores más visibles. Un adulto puede señalar la zona sin decir la respuesta.",
+            "openQuestion": "¿Qué sonido tendría?",
+            "validation": "Confirmación del niño o adulto; no requiere respuesta única."
+          },
+          "detective": {
+            "task": "Investiga dos detalles distintos y explica cómo se relacionan con la historia de la obra. Encuentra líneas de movimiento.",
+            "hint": "Compara el primer plano y el fondo. Busca una pista que apoye tu interpretación.",
+            "openQuestion": "¿Qué sonido tendría? ¿Qué detalle de la obra apoya tu idea?",
+            "validation": "Explicación oral y validación del adulto; varias interpretaciones son válidas."
+          }
+        },
+        "estimatedNarrationSeconds": 59,
+        "locationStatus": "orientativa; verificar exposición y sala antes de la visita",
+        "referenceImage": {
+          "localPath": "",
+          "previewUrl": "",
+          "sourcePage": "",
+          "status": "license-not-verified",
+          "rightsNote": "La disponibilidad pública de la foto no implica permiso para reproducir la obra protegida. No se incluye archivo hasta verificar derechos."
+        }
+      }
+    ],
+    "map": "https://cms.museoreinasofia.es/sites/default/files/Visita/plano.pdf"
+  }
+}
