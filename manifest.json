@@ -1,11 +1,11 @@
 {
   "name": "Museo Aventura",
-  "short_name": "Aventura",
+  "short_name": "Museo Aventura",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#fff7ed",
-  "theme_color": "#172554",
+  "theme_color": "#1b2b4e",
+  "background_color": "#f6f7fb",
   "lang": "es",
   "icons": [
     {
