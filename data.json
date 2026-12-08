@@ -1,618 +1,222 @@
 {
   "prado": [
     {
-      "order": 1,
-      "title": "El triunfo de la Muerte",
-      "nextClue": "¡Primer fragmento conseguido! Ahora buscamos a alguien que se convirtió en protagonista de su propia pintura. ¡Un artista que se miró al espejo hace más de quinientos años!",
-      "nextWorkId": "prado-02",
-      "nextWorkTitle": "Autorretrato",
-      "nextRoomHint": "55B",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "prado-01",
+      "title": "El triunfo de la Muerte",
       "artist": "Pieter Bruegel el Viejo",
-      "floor": "0",
       "room": "55A",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca un instrumento musical.",
-          "question": "¿Qué historia parece estar contando?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca un instrumento musical. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Qué historia parece estar contando? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Bruegel creó una escena con muchísimas pequeñas historias. Puede resultar inquietante, así que podéis pasar de largo si preferís. Fijaos en los personajes, los objetos y la música: una pintura puede hacernos pensar en lo valioso que es el tiempo. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Qué historia parece estar contando? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-1.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
+      "floor": "0",
+      "task": "Busca un instrumento musical.",
+      "clue": "¡Habéis encontrado el tiempo! Ahora buscad a un artista que se pintó a sí mismo.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a El triunfo de la Muerte, una obra de Pieter Bruegel el Viejo. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Busca un instrumento musical. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Triumph%20of%20Death%20Brueghel.jpg?width=900",
+      "audio": "audio/prado-01.ogg"
     },
     {
-      "order": 2,
-      "title": "Autorretrato",
-      "nextClue": "¡Mirad lo que dice el mapa! Nuestro próximo destino es un jardín donde nada parece normal. ¡Hay animales imposibles y frutas gigantes!",
-      "nextWorkId": "prado-03",
-      "nextWorkTitle": "El jardín de las delicias",
-      "nextRoomHint": "56A",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "prado-02",
+      "title": "Autorretrato",
       "artist": "Alberto Durero",
-      "floor": "0",
       "room": "55B",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra un detalle del cabello.",
-          "question": "¿Cómo se retrataría este artista hoy?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra un detalle del cabello. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo se retrataría este artista hoy? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Un artista decidió convertirse en protagonista de su propia obra. Observad el peinado, las manos y la ropa: cada detalle nos cuenta cómo quería presentarse ante el mundo. ¡Como un selfie de hace siglos, pero hecho con pinceles! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo se retrataría este artista hoy? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-2.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
+      "floor": "0",
+      "task": "Encuentra un detalle del cabello.",
+      "clue": "El próximo secreto vive en un jardín lleno de animales imposibles.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Autorretrato, una obra de Alberto Durero. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra un detalle del cabello. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Albrecht%20D%C3%BCrer%20-%20Self-Portrait%20at%20the%20Age%20of%20Twenty-Six%20-%20WGA07068.jpg?width=900",
+      "audio": "audio/prado-02.ogg"
     },
     {
-      "order": 3,
-      "title": "El jardín de las delicias",
-      "nextClue": "¡Qué lugar tan extraño! Ahora necesitamos encontrar un mensaje muy especial. Dicen que llegó de la mano de alguien con unas alas enormes.",
-      "nextWorkId": "prado-04",
-      "nextWorkTitle": "La Anunciación",
-      "nextRoomHint": "56B",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "prado-03",
+      "title": "El jardín de las delicias",
       "artist": "El Bosco",
-      "floor": "0",
       "room": "56A",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra un animal fantástico.",
-          "question": "¿Qué reglas tendría este jardín?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra un animal fantástico. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Qué reglas tendría este jardín? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! El Bosco inventó un jardín lleno de criaturas imposibles y detalles diminutos. No intentéis verlo todo de golpe. Recorredlo lentamente con la mirada y elegid el ser más extraño. ¡Tal vez acabáis de encontrar la puerta a otro mundo! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Qué reglas tendría este jardín? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-3.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
+      "floor": "0",
+      "task": "Busca una criatura fantástica.",
+      "clue": "¡Alguien con alas trae nuestro próximo mensaje!",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a El jardín de las delicias, una obra de El Bosco. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Busca una criatura fantástica. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=900",
+      "audio": "audio/prado-03.ogg"
     },
     {
-      "order": 4,
-      "title": "La Anunciación",
-      "nextClue": "¡Mensaje recibido! Nuestra próxima pista está escondida en una pintura donde una luz ilumina una historia importante de Madrid.",
-      "nextWorkId": "prado-05",
-      "nextWorkTitle": "El 3 de mayo de 1808",
-      "nextRoomHint": "64",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "prado-04",
+      "title": "La Anunciación",
       "artist": "Fra Angelico",
-      "floor": "0",
       "room": "56B",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca las alas del ángel.",
-          "question": "¿Cómo comunicarías una buena noticia?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca las alas del ángel. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo comunicarías una buena noticia? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Fra Angelico pintó una escena donde un mensaje llega a través de un ángel. Los gestos, los colores y las columnas nos ayudan a comprender la historia. Mirad las alas y las manos: ¡a veces una pintura parece hablar sin decir una sola palabra! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo comunicarías una buena noticia? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-4.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
-    },
-    {
-      "order": 5,
-      "title": "El 3 de mayo de 1808",
-      "nextClue": "¡Habéis encontrado la luz! Ahora buscad a un misterioso caballero vestido de negro. Parece que hace una promesa con la mano sobre el pecho.",
-      "nextWorkId": "prado-06",
-      "nextWorkTitle": "El caballero de la mano en el pecho",
-      "nextRoomHint": "8B",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
-      "id": "prado-05",
-      "artist": "Francisco de Goya",
       "floor": "0",
-      "room": "64",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra la fuente de luz.",
-          "question": "¿Qué nos enseña sobre la empatía?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra la fuente de luz. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Qué nos enseña sobre la empatía? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Goya nos muestra un episodio doloroso de la historia de Madrid. No es una imagen alegre: nos invita a pensar en la violencia y en la importancia de cuidar a los demás. Si os incomoda, podéis saltarla. Si os quedáis, observad cómo una luz dirige nuestra mirada. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Qué nos enseña sobre la empatía? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-5.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
+      "task": "Encuentra las alas del ángel.",
+      "clue": "Busca una luz que ilumina una historia difícil de Madrid.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a La Anunciación, una obra de Fra Angelico. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra las alas del ángel. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fra%20Angelico%20-%20The%20Annunciation%20-%20WGA00555.jpg?width=900",
+      "audio": "audio/prado-04.ogg"
     },
     {
-      "order": 6,
-      "title": "El caballero de la mano en el pecho",
-      "nextClue": "¡Una promesa secreta! El siguiente cuadro esconde un espejo, una princesa, un perro... ¡y un pintor que aparece dentro de su propia pintura!",
-      "nextWorkId": "prado-07",
-      "nextWorkTitle": "Las Meninas",
-      "nextRoomHint": "12",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
-      "id": "prado-06",
-      "artist": "El Greco",
-      "floor": "1",
-      "room": "8B",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra la mano sobre el pecho.",
-          "question": "¿Qué promesa podría estar haciendo?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra la mano sobre el pecho. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Qué promesa podría estar haciendo? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Este caballero de El Greco parece guardar una promesa. Su ropa oscura hace destacar el rostro y la mano. Nadie puede asegurar exactamente qué está pensando: esa es parte de la magia del arte. ¿Qué secreto imaginaríais que guarda? Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Qué promesa podría estar haciendo? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-6.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
-    },
-    {
-      "order": 7,
-      "title": "Las Meninas",
-      "nextClue": "¡Habéis descubierto el espejo! Ahora buscad tres figuras que parecen representar la amistad.",
-      "nextWorkId": "prado-08",
-      "nextWorkTitle": "Las tres Gracias",
-      "nextRoomHint": "29",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
-      "id": "prado-07",
-      "artist": "Diego Velázquez",
-      "floor": "1",
-      "room": "12",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca el espejo del fondo.",
-          "question": "¿Quién está mirando a quién?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca el espejo del fondo. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Quién está mirando a quién? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! ¡Atención, equipo! Velázquez aparece dentro de su propio cuadro. Hay una princesa, un perro, un espejo y hasta una puerta abierta al fondo. ¿Quién observa a quién? Esta pintura es un rompecabezas visual. ¡Mirad con calma antes de responder! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Quién está mirando a quién? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-7.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
-    },
-    {
-      "order": 8,
-      "title": "Las tres Gracias",
-      "nextClue": "¡Solo falta un fragmento! Nuestro último destino es un gran retrato familiar. Pero atención: entre sus personajes también se esconde el propio pintor.",
-      "nextWorkId": "prado-09",
-      "nextWorkTitle": "La familia de Carlos IV",
-      "nextRoomHint": "32",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
-      "id": "prado-08",
-      "artist": "Pedro Pablo Rubens",
-      "floor": "1",
-      "room": "29",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca flores en el paisaje.",
-          "question": "¿Cómo pintarías la amistad?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca flores en el paisaje. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo pintarías la amistad? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Rubens representó tres figuras de la mitología clásica que parecen formar un círculo. Observad sus gestos y cómo se relacionan entre sí. Podemos hablar de amistad, unión y de las diferentes formas de representar la belleza a lo largo del tiempo. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo pintarías la amistad? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-8.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
-    },
-    {
-      "order": 9,
-      "title": "La familia de Carlos IV",
-      "nextClue": "¡Lo conseguimos! ¡Los nueve fragmentos están reunidos! ¡Es hora de descubrir qué esconde el mapa!",
-      "nextWorkId": null,
-      "nextWorkTitle": null,
-      "nextRoomHint": null,
-      "nextRoomVerified": false,
-      "isFinal": true,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
-      "id": "prado-09",
+      "id": "prado-05",
+      "title": "El 3 de mayo de 1808",
       "artist": "Francisco de Goya",
+      "room": "64",
+      "floor": "0",
+      "task": "Encuentra la fuente de luz.",
+      "clue": "Un caballero vestido de negro guarda la siguiente promesa.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a El 3 de mayo de 1808, una obra de Francisco de Goya. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra la fuente de luz. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Francisco%20de%20Goya%20-%20The%20Third%20of%20May%201808.jpg?width=900",
+      "audio": "audio/prado-05.ogg"
+    },
+    {
+      "id": "prado-06",
+      "title": "El caballero de la mano en el pecho",
+      "artist": "El Greco",
+      "room": "8B",
       "floor": "1",
+      "task": "Encuentra la mano sobre el pecho.",
+      "clue": "¡Un espejo y un pintor escondido os esperan!",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a El caballero de la mano en el pecho, una obra de El Greco. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra la mano sobre el pecho. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/El%20caballero%20de%20la%20mano%20en%20el%20pecho%20-%20El%20Greco.jpg?width=900",
+      "audio": "audio/prado-06.ogg"
+    },
+    {
+      "id": "prado-07",
+      "title": "Las Meninas",
+      "artist": "Diego Velázquez",
+      "room": "12",
+      "floor": "1",
+      "task": "Encuentra el espejo del fondo.",
+      "clue": "Busca tres figuras que parecen representar la amistad.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Las Meninas, una obra de Diego Velázquez. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra el espejo del fondo. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2001.jpg?width=900",
+      "audio": "audio/prado-07.ogg"
+    },
+    {
+      "id": "prado-08",
+      "title": "Las tres Gracias",
+      "artist": "Pedro Pablo Rubens",
+      "room": "29",
+      "floor": "1",
+      "task": "Observa cómo se relacionan las figuras.",
+      "clue": "¡El último secreto está en un retrato de familia!",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Las tres Gracias, una obra de Pedro Pablo Rubens. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Observa cómo se relacionan las figuras. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Peter%20Paul%20Rubens%20-%20The%20Three%20Graces.jpg?width=900",
+      "audio": "audio/prado-08.ogg"
+    },
+    {
+      "id": "prado-09",
+      "title": "La familia de Carlos IV",
+      "artist": "Francisco de Goya",
       "room": "32",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra al pintor.",
-          "question": "¿Cómo organizarías un retrato de tu familia?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra al pintor. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo organizarías un retrato de tu familia? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Goya reunió a una familia real para un retrato de grupo. Cada persona lleva ropas especiales y tiene una expresión diferente. ¡El propio pintor también aparece! Buscadlo y pensad cómo organizaríais una fotografía familiar de vuestra propia aventura. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo organizarías un retrato de tu familia? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/prado-9.webp",
-      "illustrationNote": "Ilustración generada, no reproducción de la obra.",
-      "reward": "Fragmento del mapa",
-      "estimatedMinutes": 8
+      "floor": "1",
+      "task": "Encuentra al pintor.",
+      "clue": "¡Habéis reunido las nueve piezas!",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a La familia de Carlos IV, una obra de Francisco de Goya. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra al pintor. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Family%20of%20Charles%20IV%20by%20Francisco%20Goya.jpg?width=900",
+      "audio": "audio/prado-09.ogg"
     }
   ],
   "reina": [
     {
-      "order": 1,
-      "title": "Mujer en azul",
-      "nextClue": "¡Hemos recuperado el color! Pero una máquina de sueños también necesita historias. Busquemos un lugar donde varias personas se reunieron para conversar.",
-      "nextWorkId": "reina-02",
-      "nextWorkTitle": "La tertulia del Café de Pombo",
-      "nextRoomHint": "201.03",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-01",
+      "title": "Mujer en azul",
       "artist": "Pablo Picasso",
-      "floor": "2",
       "room": "201.02",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra tres tonos de azul.",
-          "question": "¿Cómo cambia el color lo que sentimos?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra tres tonos de azul. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo cambia el color lo que sentimos? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Picasso pintó este retrato cuando era muy joven. El vestido azul cambia el ambiente de toda la imagen. Un color puede recordarnos al cielo, al mar o a una emoción. ¿Qué pasaría si cambiásemos el azul por un amarillo brillante? Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo cambia el color lo que sentimos? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-1.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Encuentra diferentes tonos de azul.",
+      "clue": "¡La siguiente pieza está cerca! Busca La tertulia del Café de Pombo.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Mujer en azul, una obra de Pablo Picasso. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra diferentes tonos de azul. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-01.ogg"
     },
     {
-      "order": 2,
-      "title": "La tertulia del Café de Pombo",
-      "nextClue": "¡Ya tenemos las ideas! Pero ¿quién las crea? Nuestra siguiente pista está en el retrato de una joven artista que decidió pintarse a sí misma.",
-      "nextWorkId": "reina-03",
-      "nextWorkTitle": "Autorretrato",
-      "nextRoomHint": "203.02",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-02",
+      "title": "La tertulia del Café de Pombo",
       "artist": "José Gutiérrez Solana",
-      "floor": "2",
       "room": "201.03",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca las personas reunidas.",
-          "question": "¿De qué crees que hablan?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca las personas reunidas. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿De qué crees que hablan? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! En este café se reunían personas para hablar de ideas, libros y arte. Solana convirtió una conversación en una escena que podemos observar muchos años después. ¿Quién parece escuchar? ¿Quién podría estar contando la historia más increíble? Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿De qué crees que hablan? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-2.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Busca a las personas alrededor de la mesa.",
+      "clue": "¡La siguiente pieza está cerca! Busca Autorretrato.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a La tertulia del Café de Pombo, una obra de José Gutiérrez Solana. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Busca a las personas alrededor de la mesa. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-02.ogg"
     },
     {
-      "order": 3,
-      "title": "Autorretrato",
-      "nextClue": "¡Qué descubrimiento! Ahora necesitamos energía. Buscad una pintura donde los colores y las formas parecen moverse, aunque todo esté quieto.",
-      "nextWorkId": "reina-04",
-      "nextWorkTitle": "Composición vibracionista",
-      "nextRoomHint": null,
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-03",
+      "title": "Autorretrato",
       "artist": "Ángeles Santos",
-      "floor": "2",
       "room": "203.02",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Observa la mirada del retrato.",
-          "question": "¿Cómo contarías quién eres?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Observa la mirada del retrato. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo contarías quién eres? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Un artista decidió convertirse en protagonista de su propia obra. Observad el peinado, las manos y la ropa: cada detalle nos cuenta cómo quería presentarse ante el mundo. ¡Como un selfie de hace siglos, pero hecho con pinceles! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo contarías quién eres? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-3.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Observa la mirada del retrato.",
+      "clue": "¡La siguiente pieza está cerca! Busca Composición vibracionista.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Autorretrato, una obra de Ángeles Santos. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Observa la mirada del retrato. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-03.ogg"
     },
     {
-      "order": 4,
-      "title": "Composición vibracionista",
-      "nextClue": "¡La máquina empieza a vibrar! Pero le falta un mundo donde funcionar. ¡Buscad un planeta extraordinario imaginado por una artista muy joven!",
-      "nextWorkId": "reina-05",
-      "nextWorkTitle": "Un mundo",
-      "nextRoomHint": "205.06",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-04",
+      "title": "Composición vibracionista",
       "artist": "Rafael Barradas",
-      "floor": "2",
       "room": "Por confirmar",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca líneas que sugieran movimiento.",
-          "question": "¿Qué sonido tendría la obra?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca líneas que sugieran movimiento. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Qué sonido tendría la obra? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Barradas exploró la sensación de movimiento usando formas y colores. ¡Es como una canción que podemos mirar! Buscad las líneas que parecen más rápidas. No hace falta hacer ruido para imaginar el ritmo de una obra. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Qué sonido tendría la obra? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-4.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Busca líneas que sugieran movimiento.",
+      "clue": "¡La siguiente pieza está cerca! Busca Un mundo.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Composición vibracionista, una obra de Rafael Barradas. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Busca líneas que sugieran movimiento. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-04.ogg"
     },
     {
-      "order": 5,
-      "title": "Un mundo",
-      "nextClue": "¡Nuestro planeta está listo! Ahora necesitamos darle forma. La siguiente pista está en una escultura que transforma el cuerpo humano en volúmenes sorprendentes.",
-      "nextWorkId": "reina-06",
-      "nextWorkTitle": "La dama oferente",
-      "nextRoomHint": "205.09",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-05",
+      "title": "Un mundo",
       "artist": "Ángeles Santos",
-      "floor": "2",
       "room": "205.06",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca una escena imposible.",
-          "question": "¿Cómo sería tu planeta?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca una escena imposible. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo sería tu planeta? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Ángeles Santos pintó un mundo fantástico siendo muy joven. Aquí las reglas de nuestro planeta parecen haberse transformado. Buscad una escena que no podría ocurrir en la vida cotidiana. ¿Qué inventaríais vosotros para ese universo? Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo sería tu planeta? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-5.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Encuentra una escena imposible.",
+      "clue": "¡La siguiente pieza está cerca! Busca La dama oferente.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Un mundo, una obra de Ángeles Santos. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra una escena imposible. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-05.ogg"
     },
     {
-      "order": 6,
-      "title": "La dama oferente",
-      "nextClue": "¡Las formas están recuperadas! Pero nuestro mundo necesita algo muy importante: la paz. Buscad una pintura enorme, en blanco, negro y gris.",
-      "nextWorkId": "reina-07",
-      "nextWorkTitle": "Guernica",
-      "nextRoomHint": "205.10",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-06",
+      "title": "La dama oferente",
       "artist": "Pablo Picasso",
-      "floor": "2",
       "room": "205.09",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra formas geométricas.",
-          "question": "¿Qué te sugieren?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra formas geométricas. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Qué te sugieren? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Picasso transformó la figura humana en una escultura de grandes volúmenes. Observadla desde una distancia respetuosa y buscad curvas y formas redondeadas. ¡No hace falta que una escultura copie la realidad para contarnos algo! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Qué te sugieren? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-6.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Busca formas redondeadas.",
+      "clue": "¡La siguiente pieza está cerca! Busca Guernica.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a La dama oferente, una obra de Pablo Picasso. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Busca formas redondeadas. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-06.ogg"
     },
     {
-      "order": 7,
-      "title": "Guernica",
-      "nextClue": "¡Hemos recuperado el mensaje de la paz! Ahora vamos a descubrir que incluso los objetos más cotidianos pueden esconder algo extraordinario.",
-      "nextWorkId": "reina-08",
-      "nextWorkTitle": "Naturaleza muerta",
-      "nextRoomHint": "205.17",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-07",
+      "title": "Guernica",
       "artist": "Pablo Picasso",
-      "floor": "2",
       "room": "205.10",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra el toro y el caballo.",
-          "question": "¿Cómo dibujarías la paz?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra el toro y el caballo. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo dibujarías la paz? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Picasso pintó esta enorme obra para expresar el dolor causado por la guerra. Eligió el blanco, el negro y el gris. Algunas figuras parecen gritar y otras buscar ayuda. Podemos mirar con respeto y pensar cómo representaríamos la paz. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo dibujarías la paz? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-7.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Encuentra el toro y el caballo.",
+      "clue": "¡La siguiente pieza está cerca! Busca Naturaleza muerta.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Guernica, una obra de Pablo Picasso. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra el toro y el caballo. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-07.ogg"
     },
     {
-      "order": 8,
-      "title": "Naturaleza muerta",
-      "nextClue": "¡Solo falta una pieza! La encontraremos en una figura que nos invita a mirar la realidad de una manera completamente diferente.",
-      "nextWorkId": "reina-09",
-      "nextWorkTitle": "Figura",
-      "nextRoomHint": "206.02",
-      "nextRoomVerified": false,
-      "isFinal": false,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-08",
+      "title": "Naturaleza muerta",
       "artist": "Salvador Dalí",
-      "floor": "2",
       "room": "205.17",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Busca un objeto cotidiano.",
-          "question": "¿Cómo lo transformarías?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Busca un objeto cotidiano. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Cómo lo transformarías? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Dalí nos invita a mirar los objetos cotidianos de otra manera. Un objeto puede convertirse en protagonista cuando un artista juega con su forma, su posición o su significado. Elegid uno e inventad una transformación imposible. Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Cómo lo transformarías? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-8.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Encuentra un objeto cotidiano.",
+      "clue": "¡La siguiente pieza está cerca! Busca Figura.",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Naturaleza muerta, una obra de Salvador Dalí. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra un objeto cotidiano. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-08.ogg"
     },
     {
-      "order": 9,
-      "title": "Figura",
-      "nextClue": "¡Las nueve piezas están completas! ¡La Máquina de los Sueños vuelve a funcionar! ¿Qué creéis que ocurrirá ahora?",
-      "nextWorkId": null,
-      "nextWorkTitle": null,
-      "nextRoomHint": null,
-      "nextRoomVerified": false,
-      "isFinal": true,
-      "revealMode": "riddle-first",
-      "allowSkip": true,
       "id": "reina-09",
+      "title": "Figura",
       "artist": "Pablo Picasso",
-      "floor": "2",
       "room": "206.02",
-      "roomVerified": false,
-      "challenges": {
-        "explorador": {
-          "task": "Encuentra una forma sorprendente.",
-          "question": "¿Por qué dos personas pueden ver cosas distintas?",
-          "hint": "Mira primero las formas grandes y luego busca detalles pequeños."
-        },
-        "detective": {
-          "task": "Encuentra una forma sorprendente. Encuentra también otro detalle relacionado y explica por qué lo has elegido.",
-          "question": "¿Por qué dos personas pueden ver cosas distintas? ¿Qué elemento de la obra apoya tu idea?",
-          "hint": "Compara el primer plano y el fondo. No hay una sola interpretación."
-        }
-      },
-      "narration": "¡Exploradores, hemos llegado a una nueva pista! Picasso exploró formas distintas de representar a una persona. No hace falta adivinar una respuesta única. Observad desde diferentes puntos sin molestar a otros visitantes: ¡cada explorador puede descubrir una interpretación nueva! Tomad unos segundos para observar antes de contestar. No hace falta correr, y si una escena no os gusta podéis saltarla. ¡Los mejores detectives hacen preguntas y escuchan las ideas de los demás! ¿Por qué dos personas pueden ver cosas distintas? ¡Preparados para recuperar la siguiente pieza del misterio!",
-      "illustration": "images/reina-9.webp",
-      "illustrationNote": "Referencia visual original abstracta, no reproducción de la obra.",
-      "reward": "Pieza de la máquina",
-      "estimatedMinutes": 8
+      "floor": "2",
+      "task": "Encuentra una forma sorprendente.",
+      "clue": "¡La máquina de los sueños está reparada!",
+      "narration": "¡Exploradores, atención! Soy Nico y hemos llegado a Figura, una obra de Pablo Picasso. Observad despacio los detalles, los colores y los personajes. Cada rincón puede esconder una sorpresa. Hoy tenemos una misión: Encuentra una forma sorprendente. No hace falta correr ni acertar a la primera. Hablad entre vosotros: ¿qué es lo que más os sorprende? ¡Cuando encontréis vuestra pista, nos espera otro misterio!",
+      "realImageUrl": "",
+      "audio": "audio/reina-09.ogg"
     }
   ]
 }
